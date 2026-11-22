@@ -1,14 +1,7 @@
 # OTO•ARA•BUL — Automotive Catalog, Market Valuation & TR Tax Engine
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-otoarabul.com.tr-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://otoarabul.com.tr)
-[![Status](https://img.shields.io/badge/Status-Closed--Source%20Showcase-d4af37?style=flat-square)](#closed-source-notice)
-[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-Gunicorn-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![SQLite](https://img.shields.io/badge/SQLite-Read--Only%20Catalog-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Kotlin](https://img.shields.io/badge/Android-Kotlin%20%2B%20WorkManager-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![PWA](https://img.shields.io/badge/PWA-Web%20Push%20%26%20Service%20Worker-5A0FC8?style=flat-square)](#core-features)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-UI-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Docker](https://img.shields.io/badge/Docker-Non--Root%20Prod-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Status](https://img.shields.io/badge/Status-Closed--Source%20Showcase-334155?style=flat-square)](#closed-source-notice)
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 

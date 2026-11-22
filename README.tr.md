@@ -1,14 +1,7 @@
 # OTO•ARA•BUL — Otomobil Katalog, Sıfır & 2. El Değerleme ve Vergi Motoru
 
 [![Canlı Site](https://img.shields.io/badge/Canlı%20Site-otoarabul.com.tr-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://otoarabul.com.tr)
-[![Durum](https://img.shields.io/badge/Durum-Kapalı%20Kaynak%20Vitrin-d4af37?style=flat-square)](#kapalı-kaynak-notu)
-[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-Gunicorn-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![SQLite](https://img.shields.io/badge/SQLite-Salt%20Okunur%20Katalog-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Kotlin](https://img.shields.io/badge/Android-Kotlin%20%2B%20WorkManager-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![PWA](https://img.shields.io/badge/PWA-Web%20Push%20%26%20Service%20Worker-5A0FC8?style=flat-square)](#temel-özellikler)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-Arayüz-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Docker](https://img.shields.io/badge/Docker-Non--Root%20Prod-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Durum](https://img.shields.io/badge/Durum-Kapalı%20Kaynak%20Vitrin-334155?style=flat-square)](#kapalı-kaynak-notu)
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
